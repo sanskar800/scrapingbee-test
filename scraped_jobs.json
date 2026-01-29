@@ -1,0 +1,385 @@
+[
+  {
+    "url": "https://apna.co/jobs",
+    "status": "success",
+    "pages_scraped": 1,
+    "jobs_count": 14,
+    "jobs": [
+      {
+        "company": "Grill Affair",
+        "job_title": "Executive Chef",
+        "location": "Jubilee Hills, Hyderabad",
+        "salary": "₹30,000 - ₹149,999 monthly",
+        "url": "/job/hyderabad/executive-chef-528675244"
+      },
+      {
+        "company": "Grand Slam Fitness",
+        "job_title": "Production Manager",
+        "location": "Sector 58, Noida",
+        "salary": "₹40,000 - ₹149,999 monthly",
+        "url": "/job/noida/production-manager-846993996"
+      },
+      {
+        "company": "A R Industries",
+        "job_title": "Plant Head",
+        "location": "Rohini, New Delhi",
+        "salary": "₹50,000 - ₹149,999 monthly",
+        "url": "/job/new-delhi/plant-head-327055951"
+      },
+      {
+        "company": "Edumentor Study Abroad Consultancy Private Limited",
+        "job_title": "Delivery Boy Biker",
+        "location": "Park Street Area, Kolkata/Calcutta",
+        "salary": "₹132,000 - ₹149,999 monthly",
+        "url": "/job/kolkata-calcutta/delivery-boy-biker-820383884"
+      },
+      {
+        "company": "Sunil Healthcare Limited",
+        "job_title": "Sales & Marketing Manager",
+        "location": "Mahim, Mumbai Metropolitan Region",
+        "salary": "₹125,000 - ₹149,999 monthly",
+        "url": "/job/mumbai-metropolitan-region/sales-marketing-manager-819082092"
+      },
+      {
+        "company": "Dr. Heal Hospitals LLP",
+        "job_title": "Orthopedician & Anesthestist",
+        "location": "HSR Layout, Bengaluru/Bangalore",
+        "salary": "₹100,000 - ₹149,999 monthly",
+        "url": "/job/bengaluru-bangalore/orthopedician-anesthestist-898322799"
+      },
+      {
+        "company": "Cognetix India Private Limited",
+        "job_title": "Senior Databricks Engineer / Data Architect",
+        "location": "Sector 17, Delhi-NCR",
+        "salary": "₹149,999 - ₹149,999 monthly",
+        "url": "/job/delhi-ncr/senior-databricks-engineer-data-architect-949710994"
+      },
+      {
+        "company": "Tasc Business Solutions Private Limited",
+        "job_title": "Automotive Manufacturing Hiring – Production, Maintenance & Engineering Roles",
+        "location": "Kharabwadi",
+        "salary": "₹100,000 - ₹149,999 monthly",
+        "url": "/job/kharabwadi/automotive-manufacturing-hiring-production-mainten-262414136"
+      },
+      {
+        "company": "Itkedu Solutions Private Limited",
+        "job_title": "Java Developer",
+        "location": "Work from home",
+        "salary": "₹100,000 - ₹149,999 monthly",
+        "url": "/job/delhi-ncr/java-developer-434158354"
+      },
+      {
+        "company": "Desicca Foods And Chemicals Private Limited",
+        "job_title": "Vice President - Sales",
+        "location": "Powai, Mumbai/Bombay",
+        "salary": "₹100,000 - ₹149,999 monthly",
+        "url": "/job/mumbai-bombay/vice-president-sales-772075060"
+      },
+      {
+        "company": "Abdc Connect Private Limited",
+        "job_title": "PCG Relationship Manager",
+        "location": "Ahmedabad",
+        "salary": "₹149,900 - ₹149,900 monthly",
+        "url": "/job/ahmedabad/pcg-relationship-manager-203541713"
+      },
+      {
+        "company": "Gslet Exports Private Limited",
+        "job_title": "Loan Executive",
+        "location": "Tiretti, Kolkata/Calcutta",
+        "salary": "₹100,000 - ₹149,000 monthly",
+        "url": "/job/kolkata-calcutta/loan-executive-647467948"
+      },
+      {
+        "company": "ProLegion",
+        "job_title": "Mall Manager",
+        "location": "Bengaluru/Bangalore",
+        "salary": "₹100,000 - ₹149,000 monthly",
+        "url": "/job/bengaluru-bangalore/mall-manager-869405748"
+      },
+      {
+        "company": "Gslet Exports Private Limited",
+        "job_title": "Graphic and Web Designer",
+        "location": "Tiretti, Kolkata/Calcutta",
+        "salary": "₹100,000 - ₹149,000 monthly",
+        "url": "/job/kolkata-calcutta/graphic-and-web-designer-211498361"
+      }
+    ]
+  },
+  {
+    "url": "https://apply.careers.microsoft.com/careers",
+    "status": "success",
+    "pages_scraped": 1,
+    "jobs_count": 10,
+    "jobs": [
+      {
+        "company": "Microsoft",
+        "description": "We are looking for a Software Engineering IC4 to join our team in Bangalore, India. Responsibilities include designing and implementing scalable backend services, driving end-to-end ownership of components, and collaborating across disciplines to deliver features that simplify data access and governance for global customers.",
+        "job_title": "Software Engineering IC4",
+        "job_type": "Full-Time",
+        "location": "India, Karnataka, Bangalore",
+        "posted_date": "Jan 29, 2026",
+        "url": "/careers/job/1970393556746419"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Microsoft is seeking a Principle Applied Scientist in Beijing, China. This role involves contributing to advanced scientific research and development, collaborating with cross-functional teams, and driving innovation in AI and machine learning.",
+        "job_title": "Principle Applied Scientist",
+        "job_type": "Full-Time",
+        "location": "China, Beijing, Beijing",
+        "url": "/careers/job/1970393556748873"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Join Microsoft as a Technical Support Engineering IC3 in Bangalore, India. You will provide technical assistance to customers, troubleshoot complex issues, and contribute to the improvement of support processes.",
+        "job_title": "Technical Support Engineering IC3",
+        "job_type": "Full-Time",
+        "location": "India, Karnataka, Bangalore",
+        "url": "/careers/job/1970393556641940"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Microsoft is offering an Applied Scientist - Internship opportunity in Herzliya, Israel. This internship is designed for students to gain hands-on experience in scientific research and development within a leading technology company.",
+        "job_title": "Applied Scientist - Internship",
+        "job_type": "Internship",
+        "location": "Israel, Tel Aviv, Herzliya",
+        "url": "/careers/job/1970393556748462"
+      },
+      {
+        "company": "Microsoft",
+        "description": "We are hiring a Sr. Product Manager in Bangalore, India. This role focuses on defining product strategy, roadmaps, and requirements for innovative software products, working closely with engineering and design teams.",
+        "job_title": "Sr. Product Manager",
+        "job_type": "Full-Time",
+        "location": "India, Karnataka, Bangalore",
+        "url": "/careers/job/1970393556747846"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Microsoft is looking for a Software Engineer to join our team in Bangalore, India. You will be responsible for designing, developing, and maintaining software solutions, contributing to the full software development lifecycle.",
+        "job_title": "Software Engineer",
+        "job_type": "Full-Time",
+        "location": "India, Karnataka, Bangalore",
+        "url": "/careers/job/1970393556745075"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Join Microsoft as a Senior Software Engineer in Noida, India. This role involves developing and optimizing software solutions, collaborating with team members, and ensuring the delivery of high-quality code.",
+        "job_title": "Senior Software Engineer",
+        "job_type": "Full-Time",
+        "location": "India, Uttar Pradesh, Noida",
+        "url": "/careers/job/1970393556641892"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Microsoft is seeking a Software Engineering IC4 in Hyderabad, India. This position involves working on cutting-edge software development projects, contributing to the design and implementation of complex systems.",
+        "job_title": "Software Engineering IC4",
+        "job_type": "Full-Time",
+        "location": "India, Telangana, Hyderabad",
+        "url": "/careers/job/1970393556748303"
+      },
+      {
+        "company": "Microsoft",
+        "description": "We are looking for a Principal Firmware Validation Manager in Bangalore, India. This role requires leading firmware validation teams, developing test strategies, and ensuring the quality and reliability of firmware products.",
+        "job_title": "Principal Firmware Validation Manager",
+        "job_type": "Full-Time",
+        "location": "India, Karnataka, Bangalore",
+        "url": "/careers/job/1970393556749246"
+      },
+      {
+        "company": "Microsoft",
+        "description": "Join Microsoft as a Senior Research Engineer in Redmond, Washington. This role involves conducting advanced research, developing innovative solutions, and collaborating with a team of researchers and engineers.",
+        "job_title": "Senior Research Engineer",
+        "job_type": "Full-Time",
+        "location": "United States, Washington, Redmond",
+        "url": "/careers/job/1970393556745535"
+      }
+    ]
+  },
+  {
+    "url": "https://careers.oxfordshire.gov.uk/",
+    "status": "success",
+    "pages_scraped": 3,
+    "jobs_count": 30,
+    "jobs": [
+      {
+        "job_title": "Policy Officer",
+        "location": "County Hall, United Kingdom",
+        "salary": "41771 - 45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Policy-Officer/1756"
+      },
+      {
+        "job_title": "Service Manager for Care Leavers and UASC",
+        "location": "County Hall, United Kingdom",
+        "salary": "68143 - 71574",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Service-Manager-for-Care-Leavers-and-UASC/1753"
+      },
+      {
+        "job_title": "Senior Officer EHCP Casework",
+        "location": "Oxford, United Kingdom",
+        "salary": "£54,495 - £57,864",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Senior-Officer-EHCP-Casework/1752"
+      },
+      {
+        "job_title": "Case Review Officer",
+        "location": "County Hall, United Kingdom",
+        "salary": "41771 - 45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Case-Review-Officer/1747"
+      },
+      {
+        "job_title": "Social Worker - Children we Care for",
+        "location": "Oxfordshire, United Kingdom",
+        "salary": "38220 - 45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Social-Worker-Children-we-Care-for/1745"
+      },
+      {
+        "job_title": "Part Time Assistant Team Manager - Emergency Duty Team",
+        "location": "Barton Children's Centre , United Kingdom",
+        "salary": "£54,495- £57,864",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Part-Time-Assistant-Team-Manager-Emergency-Duty-Team/1743"
+      },
+      {
+        "job_title": "Senior Practitioner Emergency Duty Team - Fixed Term",
+        "location": "Barton Children's Centre , United Kingdom",
+        "salary": "£46,142 - £49,282",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Senior-Practitioner-Emergency-Duty-Team-Fixed-Term/1742"
+      },
+      {
+        "job_title": "Foundation Years Lead Advisory Teacher",
+        "location": "countywide, United Kingdom",
+        "salary": "£50,269 - £53,460",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Foundation-Years-Lead-Advisory-Teacher/1741"
+      },
+      {
+        "job_title": "Youth Worker (North/West)",
+        "location": "Oxfordshire, United Kingdom",
+        "salary": "£31537 - £34434",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Youth-Worker-NorthWest/1733"
+      },
+      {
+        "job_title": "Streetworks Inspectors",
+        "location": "Ron Groves House, Kidlington, United Kingdom",
+        "salary": "34434 - 37280",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Streetworks-Inspectors/1731"
+      },
+      {
+        "job_title": "Employment Advisor",
+        "location": "Oxfordshire , United Kingdom",
+        "salary": "34434 - 37280",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Employment-Advisor/1730"
+      },
+      {
+        "job_title": "Business Analyst Applications Support",
+        "location": "County Hall = Base, But Hybrid role, United Kingdom",
+        "salary": "31537 - 45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Business-Analyst-Applications-Support/1729"
+      },
+      {
+        "job_title": "Occupational Therapy Support Officer (Childrens Housing)",
+        "location": "Oxfordshire + homeworking, United Kingdom",
+        "salary": "31537 - 34434",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Occupational-Therapy-Support-Officer-Childrens-Housing/1728"
+      },
+      {
+        "job_title": "Director of Technology and Customer Experience",
+        "location": "Oxford, United Kingdom",
+        "salary": "£125,350 - £135,928",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Director-of-Technology-and-Customer-Experience/1725"
+      },
+      {
+        "job_title": "Deputy Chief Accountant",
+        "location": "County Hall New Road Oxford OX1 1ND, United Kingdom",
+        "salary": "50269 - 53460",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Deputy-Chief-Accountant/1723"
+      },
+      {
+        "job_title": "Resilience Officer",
+        "location": "Oxfordshire Fire and Rescue Service HQ, Kidlington, Oxfordshire, United Kingdom",
+        "salary": "£41771 - £45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Resilience-Officer/1721"
+      },
+      {
+        "job_title": "Senior Practitioner Birth Relative Support",
+        "location": "Oxford City/ Oxford North , United Kingdom",
+        "salary": "£46142 - £49282",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Senior-Practitioner-Birth-Relative-Support/1718"
+      },
+      {
+        "job_title": "Casual Senior Assistant (Driver)",
+        "location": "Library Support Services, Holton , United Kingdom",
+        "salary": "£13.94 - £15.1",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Casual-Senior-Assistant-Driver/1712"
+      },
+      {
+        "job_title": "Senior Data Analyst",
+        "location": "County Hall, Oxford, United Kingdom",
+        "salary": "£41711 - £45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Senior-Data-Analyst/1710"
+      },
+      {
+        "job_title": "Planning Obligations Officer",
+        "location": "County Hall, Oxford, United Kingdom",
+        "salary": "£38220 - £40777",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Planning-Obligations-Officer/1707"
+      },
+      {
+        "job_title": "Hearing Support Specialist",
+        "location": "Bradbury Lodge, Gordon Woodward Way, Oxford, ., United Kingdom",
+        "salary": "£38220 - £45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Hearing-Support-Specialist/1706"
+      },
+      {
+        "job_title": "Social Worker Moving into Adulthood",
+        "location": "Banbury, Abingdon",
+        "salary": "£38220.00 - £40777.00",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Social-Worker-Moving-into-Adulthood/1697"
+      },
+      {
+        "job_title": "Transport Development Officer",
+        "location": "North Oxfordshire and Oxford city, United Kingdom",
+        "salary": "£38220 - £45091",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Transport-Development-Officer/1696"
+      },
+      {
+        "job_title": "OSCP Project Officer",
+        "location": "Oxford, United Kingdom",
+        "salary": "£46142 - £49282",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/OSCP-Project-Officer/1676"
+      },
+      {
+        "job_title": "Infrastructure Negotiation Team Leader",
+        "location": "County Hall, United Kingdom",
+        "salary": "£59008 - £62422",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Infrastructure-Negotiation-Team-Leader/1666"
+      },
+      {
+        "job_title": "Digital Printer, hybrid mail - Industry Support Worker",
+        "location": "Oxford, United Kingdom",
+        "salary": "£29064 - £31022",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Digital-Printer-hybrid-mail-Industry-Support-Worker/1665"
+      },
+      {
+        "job_title": "Assistant Team Manager - Children's Services (South Oxfordshire)",
+        "location": "South Oxfordshire, United Kingdom",
+        "salary": "£50269 - £53460",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Assistant-Team-Manager-Childrens-Services-South-Oxfordshire/1648"
+      },
+      {
+        "job_title": "Children's Practitioner - Didcot",
+        "location": "Didcot, United Kingdom",
+        "salary": "£38,220 - £40,777",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Childrens-Practitioner-Didcot/1643"
+      },
+      {
+        "job_title": "Children's Practitioner - South Oxfordshire",
+        "location": "South Oxfordshire, United Kingdom",
+        "salary": "£38220 - £40777",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Childrens-Practitioner-South-Oxfordshire/1642"
+      },
+      {
+        "job_title": "Assistant Team Manager City Children's assessment service",
+        "location": "Rosehill Oxford, United Kingdom",
+        "salary": "£50269 - £53460",
+        "url": "https://careers.oxfordshire.gov.uk/jobs/job/Assistant-Team-Manager-City-Childrens-assessment-service/1582"
+      }
+    ]
+  }
+]
